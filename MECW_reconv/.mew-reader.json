@@ -1,0 +1,521 @@
+{
+  "title": "马克思恩格斯全集",
+  "volumes": [
+    {
+      "id": "1",
+      "title": "Marx Engels Collected Works Volume 1",
+      "shortTitle": "Volume 1",
+      "htmlRoot": "1",
+      "pdf": "../马恩全集英文/MECW1.pdf",
+      "pagePattern": "^MECW01-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "2",
+      "title": "Marx Engels Collected Works Volume 2",
+      "shortTitle": "Volume 2",
+      "htmlRoot": "2",
+      "pdf": "../马恩全集英文/MECW2.pdf",
+      "pagePattern": "^MECW02-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "3",
+      "title": "Marx Engels Collected Works Volume 3",
+      "shortTitle": "Volume 3",
+      "htmlRoot": "3",
+      "pdf": "../马恩全集英文/MECW3.pdf",
+      "pagePattern": "^MECW03-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "4",
+      "title": "Marx Engels Collected Works Volume 4",
+      "shortTitle": "Volume 4",
+      "htmlRoot": "4",
+      "pdf": "../马恩全集英文/MECW4.pdf",
+      "pagePattern": "^MECW04-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "5",
+      "title": "Marx Engels Collected Works Volume 5",
+      "shortTitle": "Volume 5",
+      "htmlRoot": "5",
+      "pdf": "../马恩全集英文/MECW5.pdf",
+      "pagePattern": "^MECW05-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "6",
+      "title": "Marx Engels Collected Works Volume 6",
+      "shortTitle": "Volume 6",
+      "htmlRoot": "6",
+      "pdf": "../马恩全集英文/MECW6.pdf",
+      "pagePattern": "^MECW06-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "7",
+      "title": "Marx Engels Collected Works Volume 7",
+      "shortTitle": "Volume 7",
+      "htmlRoot": "7",
+      "pdf": "../马恩全集英文/MECW7.pdf",
+      "pagePattern": "^MECW07-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "8",
+      "title": "Marx Engels Collected Works Volume 8",
+      "shortTitle": "Volume 8",
+      "htmlRoot": "8",
+      "pdf": "../马恩全集英文/MECW8.pdf",
+      "pagePattern": "^MECW08-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "9",
+      "title": "Marx Engels Collected Works Volume 9",
+      "shortTitle": "Volume 9",
+      "htmlRoot": "9",
+      "pdf": "../马恩全集英文/MECW9.pdf",
+      "pagePattern": "^MECW09-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "10",
+      "title": "Marx Engels Collected Works Volume 10",
+      "shortTitle": "Volume 10",
+      "htmlRoot": "10",
+      "pdf": "../马恩全集英文/MECW10.pdf",
+      "pagePattern": "^MECW10-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "11",
+      "title": "Marx Engels Collected Works Volume 11",
+      "shortTitle": "Volume 11",
+      "htmlRoot": "11",
+      "pdf": "../马恩全集英文/MECW11.pdf",
+      "pagePattern": "^MECW11-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "12",
+      "title": "Marx Engels Collected Works Volume 12",
+      "shortTitle": "Volume 12",
+      "htmlRoot": "12",
+      "pdf": "../马恩全集英文/MECW12.pdf",
+      "pagePattern": "^MECW12-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "13",
+      "title": "Marx Engels Collected Works Volume 13",
+      "shortTitle": "Volume 13",
+      "htmlRoot": "13",
+      "pdf": "../马恩全集英文/MECW13.pdf",
+      "pagePattern": "^MECW13-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "14",
+      "title": "Marx Engels Collected Works Volume 14",
+      "shortTitle": "Volume 14",
+      "htmlRoot": "14",
+      "pdf": "../马恩全集英文/MECW14.pdf",
+      "pagePattern": "^MECW14-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "15",
+      "title": "Marx Engels Collected Works Volume 15",
+      "shortTitle": "Volume 15",
+      "htmlRoot": "15",
+      "pdf": "../马恩全集英文/MECW15.pdf",
+      "pagePattern": "^MECW15-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "16",
+      "title": "Marx Engels Collected Works Volume 16",
+      "shortTitle": "Volume 16",
+      "htmlRoot": "16",
+      "pdf": "../马恩全集英文/MECW16.pdf",
+      "pagePattern": "^MECW16-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "17",
+      "title": "Marx Engels Collected Works Volume 17",
+      "shortTitle": "Volume 17",
+      "htmlRoot": "17",
+      "pdf": "../马恩全集英文/MECW17.pdf",
+      "pagePattern": "^MECW17-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "18",
+      "title": "Marx Engels Collected Works Volume 18",
+      "shortTitle": "Volume 18",
+      "htmlRoot": "18",
+      "pdf": "../马恩全集英文/MECW18.pdf",
+      "pagePattern": "^MECW18-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "19",
+      "title": "Marx Engels Collected Works Volume 19",
+      "shortTitle": "Volume 19",
+      "htmlRoot": "19",
+      "pdf": "../马恩全集英文/MECW19.pdf",
+      "pagePattern": "^MECW19-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "20",
+      "title": "Marx Engels Collected Works Volume 20",
+      "shortTitle": "Volume 20",
+      "htmlRoot": "20",
+      "pdf": "../马恩全集英文/MECW20.pdf",
+      "pagePattern": "^MECW20-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "21",
+      "title": "Marx Engels Collected Works Volume 21",
+      "shortTitle": "Volume 21",
+      "htmlRoot": "21",
+      "pdf": "../马恩全集英文/MECW21.pdf",
+      "pagePattern": "^MECW21-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "22",
+      "title": "Marx Engels Collected Works Volume 22",
+      "shortTitle": "Volume 22",
+      "htmlRoot": "22",
+      "pdf": "../马恩全集英文/MECW22.pdf",
+      "pagePattern": "^MECW22-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "23",
+      "title": "Marx Engels Collected Works Volume 23",
+      "shortTitle": "Volume 23",
+      "htmlRoot": "23",
+      "pdf": "../马恩全集英文/MECW23.pdf",
+      "pagePattern": "^MECW23-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "24",
+      "title": "Marx Engels Collected Works Volume 24",
+      "shortTitle": "Volume 24",
+      "htmlRoot": "24",
+      "pdf": "../马恩全集英文/MECW24.pdf",
+      "pagePattern": "^MECW24-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "25",
+      "title": "Marx Engels Collected Works Volume 25",
+      "shortTitle": "Volume 25",
+      "htmlRoot": "25",
+      "pdf": "../马恩全集英文/MECW25.pdf",
+      "pagePattern": "^MECW25-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "26",
+      "title": "Marx Engels Collected Works Volume 26",
+      "shortTitle": "Volume 26",
+      "htmlRoot": "26",
+      "pdf": "../马恩全集英文/MECW26.pdf",
+      "pagePattern": "^MECW26-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "27",
+      "title": "Marx Engels Collected Works Volume 27",
+      "shortTitle": "Volume 27",
+      "htmlRoot": "27",
+      "pdf": "../马恩全集英文/MECW27.pdf",
+      "pagePattern": "^MECW27-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "28",
+      "title": "Marx Engels Collected Works Volume 28",
+      "shortTitle": "Volume 28",
+      "htmlRoot": "28",
+      "pdf": "../马恩全集英文/MECW28.pdf",
+      "pagePattern": "^MECW28-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "29",
+      "title": "Marx Engels Collected Works Volume 29",
+      "shortTitle": "Volume 29",
+      "htmlRoot": "29",
+      "pdf": "../马恩全集英文/MECW29.pdf",
+      "pagePattern": "^MECW29-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "30",
+      "title": "Marx Engels Collected Works Volume 30",
+      "shortTitle": "Volume 30",
+      "htmlRoot": "30",
+      "pdf": "../马恩全集英文/MECW30.pdf",
+      "pagePattern": "^MECW30-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "31",
+      "title": "Marx Engels Collected Works Volume 31",
+      "shortTitle": "Volume 31",
+      "htmlRoot": "31",
+      "pdf": "../马恩全集英文/MECW31.pdf",
+      "pagePattern": "^MECW31-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "32",
+      "title": "Marx Engels Collected Works Volume 32",
+      "shortTitle": "Volume 32",
+      "htmlRoot": "32",
+      "pdf": "../马恩全集英文/MECW32.pdf",
+      "pagePattern": "^MECW32-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "33",
+      "title": "Marx Engels Collected Works Volume 33",
+      "shortTitle": "Volume 33",
+      "htmlRoot": "33",
+      "pdf": "../马恩全集英文/MECW33.pdf",
+      "pagePattern": "^MECW33-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "34",
+      "title": "Marx Engels Collected Works Volume 34",
+      "shortTitle": "Volume 34",
+      "htmlRoot": "34",
+      "pdf": "../马恩全集英文/MECW34.pdf",
+      "pagePattern": "^MECW34-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "35",
+      "title": "Marx Engels Collected Works Volume 35",
+      "shortTitle": "Volume 35",
+      "htmlRoot": "35",
+      "pdf": "../马恩全集英文/MECW35.pdf",
+      "pagePattern": "^MECW35-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "36",
+      "title": "Marx Engels Collected Works Volume 36",
+      "shortTitle": "Volume 36",
+      "htmlRoot": "36",
+      "pdf": "../马恩全集英文/MECW36.pdf",
+      "pagePattern": "^MECW36-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "37",
+      "title": "Marx Engels Collected Works Volume 37",
+      "shortTitle": "Volume 37",
+      "htmlRoot": "37",
+      "pdf": "../马恩全集英文/MECW37.pdf",
+      "pagePattern": "^MECW37-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "38",
+      "title": "Marx Engels Collected Works Volume 38",
+      "shortTitle": "Volume 38",
+      "htmlRoot": "38",
+      "pdf": "../马恩全集英文/MECW38.pdf",
+      "pagePattern": "^MECW38-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "39",
+      "title": "Marx Engels Collected Works Volume 39",
+      "shortTitle": "Volume 39",
+      "htmlRoot": "39",
+      "pdf": "../马恩全集英文/MECW39.pdf",
+      "pagePattern": "^MECW39-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "40",
+      "title": "Marx Engels Collected Works Volume 40",
+      "shortTitle": "Volume 40",
+      "htmlRoot": "40",
+      "pdf": "../马恩全集英文/MECW40.pdf",
+      "pagePattern": "^MECW40-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "41",
+      "title": "Marx Engels Collected Works Volume 41",
+      "shortTitle": "Volume 41",
+      "htmlRoot": "41",
+      "pdf": "../马恩全集英文/MECW41.pdf",
+      "pagePattern": "^MECW41-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "42",
+      "title": "Marx Engels Collected Works Volume 42",
+      "shortTitle": "Volume 42",
+      "htmlRoot": "42",
+      "pdf": "../马恩全集英文/MECW42.pdf",
+      "pagePattern": "^MECW42-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "43",
+      "title": "Marx Engels Collected Works Volume 43",
+      "shortTitle": "Volume 43",
+      "htmlRoot": "43",
+      "pdf": "../马恩全集英文/MECW43.pdf",
+      "pagePattern": "^MECW43-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "44",
+      "title": "Marx Engels Collected Works Volume 44",
+      "shortTitle": "Volume 44",
+      "htmlRoot": "44",
+      "pdf": "../马恩全集英文/MECW44.pdf",
+      "pagePattern": "^MECW44-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "45",
+      "title": "Marx Engels Collected Works Volume 45",
+      "shortTitle": "Volume 45",
+      "htmlRoot": "45",
+      "pdf": "../马恩全集英文/MECW45.pdf",
+      "pagePattern": "^MECW45-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "46",
+      "title": "Marx Engels Collected Works Volume 46",
+      "shortTitle": "Volume 46",
+      "htmlRoot": "46",
+      "pdf": "../马恩全集英文/MECW46.pdf",
+      "pagePattern": "^MECW46-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "47",
+      "title": "Marx Engels Collected Works Volume 47",
+      "shortTitle": "Volume 47",
+      "htmlRoot": "47",
+      "pdf": "../马恩全集英文/MECW47.pdf",
+      "pagePattern": "^MECW47-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "48",
+      "title": "Marx Engels Collected Works Volume 48",
+      "shortTitle": "Volume 48",
+      "htmlRoot": "48",
+      "pdf": "../马恩全集英文/MECW48.pdf",
+      "pagePattern": "^MECW48-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "49",
+      "title": "Marx Engels Collected Works Volume 49",
+      "shortTitle": "Volume 49",
+      "htmlRoot": "49",
+      "pdf": "../马恩全集英文/MECW49.pdf",
+      "pagePattern": "^MECW49-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    },
+    {
+      "id": "50",
+      "title": "Marx Engels Collected Works Volume 50",
+      "shortTitle": "Volume 50",
+      "htmlRoot": "50",
+      "pdf": "../马恩全集英文/MECW50.pdf",
+      "pagePattern": "^MECW50-(?<page>\\d+)\\.html?$",
+      "pageLabel": "{page}",
+      "toc": []
+    }
+  ],
+  "settings": {
+    "brightness": 85,
+    "paper": "#f4edd8",
+    "ink": "#2b2925",
+    "invert": false,
+    "horizontal": false,
+    "splitView": true,
+    "scale": "1.25",
+    "editorScale": 1,
+    "tagScale": 1,
+    "diffHighlight": true,
+    "sourceDiffHighlight": true,
+    "selectionHighlight": true,
+    "italicDetection": true,
+    "boldDetection": false
+  }
+}
