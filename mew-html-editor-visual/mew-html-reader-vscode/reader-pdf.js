@@ -58,7 +58,8 @@ function persistState() {
     htmlUri: pending.htmlUri,
     pdfUri: pending.pdfUri,
     fileName: pending.fileName,
-    pageLabel: pending.pageLabel
+    pageLabel: pending.pageLabel,
+    maxPage: pending.maxPage
   } : undefined };
   vscode.setState(saved);
   vscode.postMessage({ type: "pdfState", state: saved });
@@ -88,7 +89,7 @@ function showScale() { zoom.value = viewer?.currentScale ? `${scalePercent(viewe
 function showPage(number = viewer?.currentPageNumber || 1) {
   const count = viewer?.pagesCount || 0;
   pageNumber.value = String(labels?.[number - 1] ?? number);
-  pageCount.value = String(count);
+  pageCount.value = String(pending?.maxPage ?? "");
   document.querySelector("#previous").disabled = number <= 1;
   document.querySelector("#next").disabled = !count || number >= count;
 }
@@ -277,6 +278,7 @@ async function loadPdf(message) {
     Boolean(message.htmlUri) && message.htmlUri === pending?.htmlUri;
   pending = message;
   persistState();
+  showPage();
   title.textContent = message.fileName || "MEW PDF";
   title.title = title.textContent;
   // HTML navigation can resend the same volume while it is still opening.
@@ -347,11 +349,11 @@ async function initializeReview() {
       reviewRequests.set(id, { resolve, reject, timer }); send(type, { id, ...data });
     });
   }
-  function receiveSource(snapshot) {
+  function receiveSource(snapshot, userSelection) {
     if (!snapshot) return;
     if (sourceSnapshot?.uri !== snapshot.uri) window.ReplacementReview?.close();
     sourceSnapshot = snapshot;
-    source.receive(snapshot);
+    source.receive(snapshot, userSelection);
     window.ReplacementReview?.refreshMenu();
     window.ReplacementReview?.refreshPresentation();
   }
@@ -363,8 +365,11 @@ async function initializeReview() {
     getPdfViewer: () => viewer,
     getSourceEditor: () => sourceSnapshot?.uri ? editor : null,
     getPdfSourcePages: () => (labels || []).flatMap((label, i) => {
-      const page = Number(String(label).match(/^(\d+)/)?.[1]);
-      return page >= sourceSnapshot?.pageStart && page < sourceSnapshot?.pageEnd ? [i + 1] : [];
+      const text = String(label).trim(), number = Number(text);
+      const page = Number.isSafeInteger(number) ? number : text;
+      return (typeof page === "number" && typeof sourceSnapshot?.pageStart === "number"
+        ? page >= sourceSnapshot?.pageStart && (typeof sourceSnapshot?.pageEnd !== "number" || page < sourceSnapshot?.pageEnd)
+        : page === sourceSnapshot?.pageStart) ? [i + 1] : [];
     }),
     notify: showStatus
   };
@@ -386,7 +391,7 @@ async function initializeReview() {
       void source.runReviewAction(message.action).catch(error => showStatus(error.message));
     if (message?.type === "reviewSourceAction" && message.request?.model === sourceSnapshot?.uri && message.request.version === sourceSnapshot?.version)
       void source.getAction(message.action)?.run(source, message.request).catch(error => showStatus(error.message));
-    if (message?.type === "reviewSource") receiveSource(message.snapshot);
+    if (message?.type === "reviewSource") receiveSource(message.snapshot, message.userSelection);
     if (message?.type === "reviewResult") {
       const request = reviewRequests.get(message.id);
       if (!request) return;

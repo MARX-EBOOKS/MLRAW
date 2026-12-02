@@ -1,10 +1,10 @@
 {
-  "brightness": 90.0,
+  "brightness": 85.0,
   "paper": "#f4edd8",
   "ink": "#2b2925",
   "invert": false,
   "horizontal": false,
-  "splitView": true,
+  "splitView": false,
   "scale": "1.25",
   "editorScale": 1,
   "tagScale": 1,
