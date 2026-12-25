@@ -1,1 +1,0 @@
-node reader-server.js -p 17000 --config {MECWdirectory}/.mew-reader.json
